@@ -2,6 +2,16 @@
 
 A dated record of what changed each day. The game lives in a Roblox place (the scripts are not in this repo), so this log and the screenshots are the public record of the work.
 
+## 2026-11-20 (overnight run, saved, not published)
+- **An unattended overnight pass** over a queue I wrote beforehand. Highlights:
+  - **New anomalies:** a leak spreading across the diner ceiling, handprints on the front window, and a lift indicator at the Lunaire that counts down to a basement that doesn't exist. Each one is obvious on early nights and subtle later. ![Handprints on the front window](screenshots/moonlite-window-hands.jpg)
+  - **Lost & Found:** 8 new box items for Weeks 2–5, modelled in Blender from a script, so every week has something to chase. ![The new items on the reference rig](screenshots/lost-found-weeks-2-5.jpg)
+  - **Retention:** a crew photo at dawn when a week is beaten, which is saved as a card in the Journal. Also a "Previously:" line on the clock-in card and a completion % per venue. ![The crew photo](screenshots/crew-photo.jpg)
+  - **Accessibility:** sound captions with a direction arrow, and a reduce-flashing setting.
+  - **Atmosphere:** passing cars (and one that parks and turns its lights off), rain on the glass, a counter radio, and the diner wearing down as the night goes on.
+  - **Weeks 7 and 8:** design notes plus hidden skeletons for The Inspector (a rating card) and The Delivery Driver (a working knock system on the loading-dock door).
+- **Bug sweep:** a scripted full night of every week at both venues, with 0 errors. Found and fixed along the way: hidden decor parts that sat at the world origin, and an unfinished week that showed on the title screen. The kitchen pans now hang where you can actually see them swing.
+
 ## 2026-11-16
 - **Table service at the Lunaire (saved, not published).** The fine-dining venue no longer plays like the diner at a fancier bar. Decided today: this comes before the first Lunaire week's hunter.
   - Parties of one or two come up in the hotel lift and queue by the host stand asking to be seated. Hold E on them and they walk to their table and sit down. Wait too long and they leave.
