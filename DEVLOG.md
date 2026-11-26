@@ -2,6 +2,19 @@
 
 A dated record of what changed each day. The game lives in a Roblox place (the scripts are not in this repo), so this log and the screenshots are the public record of the work.
 
+## 2026-11-26 (overnight run, saved, not published)
+- **A self-test for every week.** One debug command now plays a night of every week at the current venue (start, a serve, a report, a strike, a seated party at the Lunaire, the 3 AM hunt, a catch, dawn) and reports pass or fail for each step, plus any console errors. All five diner weeks take about three and a half minutes. I ran it after every group of changes: 40/40 at the diner and 18/18 at the Lunaire by the end.
+- **Script backups inside the place file.** Studio can't send scripts out over HTTP, so a helper copies every script's source into the place itself (105 scripts, 1.3 MB). It can diff a backup against the live scripts and restore any one of them.
+- **The Moonlite art pass.** The diner was still mostly built from plain blocks. Blender kits modelled earlier were imported and dressed into it one area at a time: a fluted stainless counter with a chrome foot rail, condiment caddies and a cake dome, cast-iron skillets on a pan rail, a 1950s wall clock and records, saucer lamps, basement crates and a coal bin, and an atomic starburst on the pylon sign. Anything a script looks up is hidden rather than removed, and paths were re-checked after each area. ![The new counter](screenshots/moonlite-counter-art.jpg)
+- **Week 6 (still hidden):** played through nights 1-4 and fixed what felt unfair. The latch warning now reaches everyone, not just the players near the kitchen, and two heavy thumps from inside the walk-in warn that it's close. Also four authored scares, one a night, that are never dangerous: the door bulging, your own breath fogging in the locker room, a crew member's name in frost on the foyer mirror, and frost footprints that walk out of the walk-in and back. ![A name in frost](screenshots/freezer-frost-name.jpg)
+- **Bigger parties** of three or four now take the banquet table in private dining, so one wrong guest can hide in a real group.
+- **Content:** eight new anomalies, each with an obvious version for the first nights and a subtle one later. At the diner: the records swing off the wall, the staff photo hangs upside down, the plaque reads "CLOSED 1954", the neon moon spins. At the Lunaire: the specials board lists the staff, a bar stool lies on its side, the lobby roses die, a palm wilts. There are also eight more Lost & Found items for Weeks 2-5 (a painted grin, a little Moony hat, a generator backpack and others).
+- **Journal margin notes.** Every one of the 81 journal pages now has a handwritten tip in the margin, as if left by whoever worked the shift before you. ![Margin notes in the journal](screenshots/journal-margin-notes.jpg)
+- **The first ten minutes:**
+  - On night 1 of every week, a couple of minutes in, the lights stutter. In Weeks 1 and 6, the hunter is standing at the far end of the room you're looking at, lit for less than half a second, and then it's gone. It's purely a scare: it can't catch you and there's nothing to report. ![The first glimpse (held still for the photo)](screenshots/first-glimpse.jpg)
+  - A new player's first anomalous customer is now always one you can't miss (headless, a third arm, puppet strings...), and the quiet diner props wait until night 2.
+  - The tutorial cards now follow the venue (the bar, the sauté station, the cellar) and were cut down.
+
 ## 2026-11-20 (overnight run, saved, not published)
 - **An unattended overnight pass** over a queue I wrote beforehand. Highlights:
   - **New anomalies:** a leak spreading across the diner ceiling, handprints on the front window, and a lift indicator at the Lunaire that counts down to a basement that doesn't exist. Each one is obvious on early nights and subtle later. ![Handprints on the front window](screenshots/moonlite-window-hands.jpg)
