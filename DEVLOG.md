@@ -21,6 +21,15 @@ A dated record of what changed each day. The game lives in a Roblox place (the s
   - **Two more Lost & Found Legendaries.** For Week 4, a stovepipe hat far too tall for any doorway. For Week 5, Mr. Grey's unanswered order: a ❓ bubble floating over a ticket spike. ![Too Tall](screenshots/too-tall-hat.jpg)
   - **A bug the new hat exposed:** the "wobble" effect tag had never worked. The importer quietly turned every wobble part into a googly-eye pupil. Now only the googly eyes get that, and wobble parts sway together from the hat's base.
   - **A leftover blockout fix:** the Lunaire's dumbwaiter shaft was still bright magenta from the blockout; it's dark concrete now.
+  - **And four more:**
+    - At the diner, the ceiling fan that hasn't worked in years spins up hard and rattles. It turns on a physics motor, so it stays smooth on every player's screen.
+    - The cash register rings by itself and its drawer bangs open, throwing bills onto the floor. Later in the week, all you get is its NO SALE flag, up when nobody rang. ![No sale](screenshots/register-drawer.jpg)
+    - At the Lunaire, the candelabra in private dining burns black and pours dark smoke. ![Black candles](screenshots/black-candles.jpg)
+    - The trophy case frosts over from the inside.
+    - The Journal now has 102 pages, including one Week 2 page that had been silently missing.
+  - **Small fixes:**
+    - Week 5's order pad no longer slides under the answering-machine panel while a tape plays.
+    - Sound captions name tonight's new sounds correctly; a reused bell sound would have read "door bell".
   - Self-test after each change: Lunaire 18/18, diner 8/8.
 
 ## 2026-11-26 (overnight run, saved, not published)
