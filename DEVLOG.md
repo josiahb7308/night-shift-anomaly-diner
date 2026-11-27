@@ -13,6 +13,15 @@ A dated record of what changed each day. The game lives in a Roblox place (the s
 - **Four more Lost & Found items**, modelled from a script, one for each of Weeks 2–5, including Week 4's first Mythic: the rules from the Night Manager's board, orbiting your head.
 - **Code health.** I profiled both venues under the automated test load. Server and client both hold a steady 60 fps, worst frames 47 ms and 21 ms. I also calibrated the script profiler against a known 200 ms loop, which showed its per-script numbers can't be trusted at this load. I made two small efficiency fixes anyway (rain on dry nights, mirrors you aren't looking at) and moved the helpers the two venues' anomaly modules had copied into one shared module.
 - **Verification:** after every group of changes, the self-test played a full night at both venues, 26 checks (diner 8/8, Lunaire 18/18 across two weeks) with a clean console. Scripts were backed up inside the place before and after.
+- **Later the same day:**
+  - **Four more anomalies:**
+    - At the diner, a security camera in the corner turns to follow whoever is nearest, with a blinking red record light. A thin black figure also clings to the utility pole across the road, outlined by the gas station's lights. ![Something on the pole](screenshots/pole-figure.jpg)
+    - At the Lunaire, every table lamp burns icy blue, and frosted footprints walk out of the lift and stop in the middle of the foyer.
+    - The Journal now has 97 pages.
+  - **Two more Lost & Found Legendaries.** For Week 4, a stovepipe hat far too tall for any doorway. For Week 5, Mr. Grey's unanswered order: a ❓ bubble floating over a ticket spike. ![Too Tall](screenshots/too-tall-hat.jpg)
+  - **A bug the new hat exposed:** the "wobble" effect tag had never worked. The importer quietly turned every wobble part into a googly-eye pupil. Now only the googly eyes get that, and wobble parts sway together from the hat's base.
+  - **A leftover blockout fix:** the Lunaire's dumbwaiter shaft was still bright magenta from the blockout; it's dark concrete now.
+  - Self-test after each change: Lunaire 18/18, diner 8/8.
 
 ## 2026-11-26 (overnight run, saved, not published)
 - **A self-test for every week.** One debug command now plays a night of every week at the current venue (start, a serve, a report, a strike, a seated party at the Lunaire, the 3 AM hunt, a catch, dawn) and reports pass or fail for each step, plus any console errors. All five diner weeks take about three and a half minutes. I ran it after every group of changes: 40/40 at the diner and 18/18 at the Lunaire by the end.
