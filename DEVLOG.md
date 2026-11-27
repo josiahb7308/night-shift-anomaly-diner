@@ -27,10 +27,14 @@ A dated record of what changed each day. The game lives in a Roblox place (the s
     - At the Lunaire, the candelabra in private dining burns black and pours dark smoke. ![Black candles](screenshots/black-candles.jpg)
     - The trophy case frosts over from the inside.
     - The Journal now has 102 pages, including one Week 2 page that had been silently missing.
+  - **Round five:**
+    - At the diner, every ketchup-and-mustard caddy in the place turns up stacked two high on one booth table. ![Condiments](screenshots/condiments.jpg)
+    - The Grand Lunaire's tables now carry brass number cards, one to eight. Some nights they all read 13. Later in the week it's only one. ![Table thirteen](screenshots/table-thirteen.jpg)
+    - Both new pieces of decor (the table cards and the register's NO SALE flag) were modelled in Blender rather than built from blocks, in a headless script, 280 triangles for the pair.
   - **Small fixes:**
     - Week 5's order pad no longer slides under the answering-machine panel while a tape plays.
     - Sound captions name tonight's new sounds correctly; a reused bell sound would have read "door bell".
-  - Self-test after each change: Lunaire 18/18, diner 8/8.
+  - Self-test after each change: Lunaire 18/18, diner 8/8. The Journal is up to 104 pages.
 
 ## 2026-11-26 (overnight run, saved, not published)
 - **A self-test for every week.** One debug command now plays a night of every week at the current venue (start, a serve, a report, a strike, a seated party at the Lunaire, the 3 AM hunt, a catch, dawn) and reports pass or fail for each step, plus any console errors. All five diner weeks take about three and a half minutes. I ran it after every group of changes: 40/40 at the diner and 18/18 at the Lunaire by the end.
